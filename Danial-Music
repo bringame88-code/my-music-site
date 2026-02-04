@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Даниал Итекбаев | Егор Крид</title>
+    <style>
+        :root {
+            --bg-color: #050505;
+            --card-bg: #111111;
+            --accent-color: #ff0000; 
+            --text-color: #ffffff;
+            --secondary-text: #aaaaaa;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            overflow-x: hidden;
+            padding-bottom: 120px;
+        }
+
+        /* Анимированный фон */
+        #particles-js {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: radial-gradient(circle at center, #1a0000 0%, #050505 100%);
+        }
+
+        header {
+            height: 50vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: clamp(2.5rem, 8vw, 5rem);
+            text-transform: uppercase;
+            letter-spacing: 8px;
+            margin: 0;
+            background: linear-gradient(to right, #fff, var(--accent-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 15px rgba(255, 0, 0, 0.5));
+        }
+
+        .author-badge {
+            background: var(--accent-color);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            margin-top: 10px;
+            letter-spacing: 1px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: -40px auto 0;
+            padding: 20px;
+        }
+
+        .about-card {
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 24px;
+            border: 1px solid #222;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.8);
+            backdrop-filter: blur(10px);
+        }
+
+        .about-card h2 {
+            color: var(--accent-color);
+            text-transform: uppercase;
+            font-size: 1rem;
+            letter-spacing: 3px;
+        }
+
+        .song-title {
+            margin-top: 30px;
+            padding: 10px 20px;
+            border-left: 3px solid var(--accent-color);
+            background: rgba(255, 255, 255, 0.05);
+            display: inline-block;
+            border-radius: 0 10px 10px 0;
+        }
+
+        /* Фиксированный плеер */
+        .fixed-player {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 90%;
+            max-width: 400px;
+            background: rgba(17, 17, 17, 0.95);
+            border: 1px solid var(--accent-color);
+            border-radius: 20px;
+            padding: 15px;
+            box-shadow: 0 -10px 30px rgba(255, 0, 0, 0.3);
+            z-index: 1000;
+        }
+
+        iframe { border-radius: 10px; }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: var(--secondary-text);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<div id="particles-js"></div>
+
+<header>
+    <h1>EK FAMILY</h1>
+    <div class="author-badge">BY DANIAL ITEKBAEV</div>
+</header>
+
+<div class="container">
+    <section class="about-card">
+        <h2>Автор проекта: <span style="color: white;">Даниал Итекбаев</span></h2>
+        <p>Добро пожаловать. Здесь я делюсь своим главным хобби — музыкой. Треки Егора Крида для меня — это стиль, искренность и мощная энергия.</p>
+        
+        <div class="song-title">
+            🔥 Трек дня: <b>Егор Крид — Завтра</b>
+        </div>
+    </section>
+</div>
+
+<div class="fixed-player">
+    <div style="font-size: 0.7rem; color: #888; margin-bottom: 8px; text-align: center; font-weight: bold;">PLAYER BY DANIAL</div>
+    <iframe width="100%" height="80" 
+        src="https://www.youtube.com/embed/rqKIv-sBiSM?controls=1" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+    </iframe>
+</div>
+
+<footer>
+    <p>&copy; 2026 Создано специально для Даниала Итекбаева</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+<script>
+    particlesJS('particles-js', {
+        "particles": {
+            "number": { "value": 60 },
+            "color": { "value": "#ff0000" },
+            "shape": { "type": "circle" },
+            "opacity": { "value": 0.4 },
+            "size": { "value": 3 },
+            "line_linked": { "enable": true, "distance": 150, "color": "#ff0000", "opacity": 0.2, "width": 1 },
+            "move": { "enable": true, "speed": 2 }
+        },
+        "interactivity": {
+            "events": { "onhover": { "enable": true, "mode": "repulse" } }
+        }
+    });
+</script>
+
+</body>
+</html>
